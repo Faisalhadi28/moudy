@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Moudy Syahputrie - Hospitality Student Portfolio | Front Office, Food & Beverage, Basic English"
+    />
+    <meta
+      name="keywords"
+      content="hospitality, front office, food beverage, SMK WIKRAMA BOGOR, portfolio"
+    />
+    <title>Moudy Syahputrie | Hospitality Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- EmailJS Library -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark-mode">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">
+          <span class="loader-initial">M</span>
+          <div class="loader-line"></div>
+        </div>
+        <p class="loader-text">Crafting Excellence</p>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-initial">M</span><span class="logo-name">oudy</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-grain"></div>
+      </div>
+      <div class="floating-elements">
+        <div class="float-el fe1">✦</div>
+        <div class="float-el fe2">◆</div>
+        <div class="float-el fe3">✦</div>
+        <div class="float-el fe4">⬟</div>
+        <div class="float-el fe5">✦</div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-up">SMK WIKRAMA BOGOR</p>
+        <h1 class="hero-title reveal-up">Moudy<br /><em>Syahputrie</em></h1>
+        <p class="hero-subtitle reveal-up">Perhotelan (Hospitality)</p>
+        <div class="hero-cta reveal-up">
+          <a href="#gallery" class="btn btn-gold">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <span class="badge-ring"></span>
+        <span class="badge-text">Excellence · Service · Professional</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Who I Am</span>
+          <h2 class="section-title">Moudy <em>Syahputrie</em></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-portrait reveal-left">
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.png"
+                alt="Moudy Syahputrie"
+                class="portrait-image"
+              />
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <h3 class="about-name">Moudy Syahputrie</h3>
+            <p class="about-role">Perhotelan Student · SMK Wikrama Bogor</p>
+            <div class="about-divider"></div>
+            <p class="about-bio">
+              Passionate hospitality student with strong dedication to providing
+              excellent guest service. Trained in front office operations, food
+              & beverage service, and professional communication. Committed to
+              delivering memorable experiences through attentiveness and
+              professionalism.
+            </p>
+            <div class="about-values">
+              <div class="value-chip">✦ Guest Satisfaction</div>
+              <div class="value-chip">✦ Professional Excellence</div>
+              <div class="value-chip">✦ Quick Learner</div>
+              <div class="value-chip">✦ Team Player</div>
+            </div>
+            <div class="about-info-grid">
+              <div class="info-row">
+                <span>Location</span><strong>Sindangsari, Bogor Timur</strong>
+              </div>
+              <div class="info-row">
+                <span>Email</span><strong>msyahputrie@gmail.com</strong>
+              </div>
+              <div class="info-row">
+                <span>Phone</span><strong>+62 817-7982-9003</strong>
+              </div>
+              <div class="info-row">
+                <span>Status</span><strong>Available for Opportunities</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Core Competencies</span>
+          <h2 class="section-title">Hospitality <em>Skills</em></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal-up" style="--d: 0.05s">
+            <div class="skill-icon">
+              <i class="fas fa-hotel"></i>
+            </div>
+            <h4>Front Office Operations</h4>
+            <p>
+              Check-in/out procedures, reservation management, guest
+              registration and professional service
+            </p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="95"></div>
+            </div>
+          </div>
+          <div class="skill-card reveal-up" style="--d: 0.1s">
+            <div class="skill-icon">
+              <i class="fas fa-language"></i>
+            </div>
+            <h4>Basic English</h4>
+            <p>
+              Hospitality communication, guest interaction, professional English
+              conversation
+            </p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="75"></div>
+            </div>
+          </div>
+          <div class="skill-card reveal-up" style="--d: 0.15s">
+            <div class="skill-icon">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <h4>Food & Beverage</h4>
+            <p>
+              Table service, guest escorting, napkin folding, F&B presentation
+              and professional service
+            </p>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="88"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">My Work</span>
+          <h2 class="section-title">School <em>Projects</em></h2>
+        </div>
+        <div class="projects-timeline">
+          <div class="project-item reveal-left">
+            <div class="project-marker"><span>01</span></div>
+            <div class="project-card">
+              <h4>Front Office Operations</h4>
+              <p class="project-desc">
+                Guest check-in & check-out procedures, reservation management,
+                and professional telephone operations at SMK Wikrama Bogor hotel
+                practice unit.
+              </p>
+              <div class="project-tags">
+                <span>Check-in/out</span><span>Reservations</span
+                ><span>Service</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-item reveal-right">
+            <div class="project-marker"><span>02</span></div>
+            <div class="project-card">
+              <h4>Food & Beverage Service</h4>
+              <p class="project-desc">
+                Professional food and beverage service including waitering,
+                table setup, napkin folding, and guest service excellence.
+              </p>
+              <div class="project-tags">
+                <span>Table Service</span><span>F&B</span
+                ><span>Hospitality</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-item reveal-left">
+            <div class="project-marker"><span>03</span></div>
+            <div class="project-card">
+              <h4>Event Organization</h4>
+              <p class="project-desc">
+                Coordinating and managing school events with professionalism,
+                guest management, and operational excellence.
+              </p>
+              <div class="project-tags">
+                <span>Event Management</span><span>Organization</span
+                ><span>Service</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Visual Portfolio</span>
+          <h2 class="section-title">Project <em>Gallery</em></h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item gi-tall reveal-up" style="--d: 0.05s">
+            <img src="assets/fo.png" alt="Front Office Practice" />
+            <div class="gi-overlay">
+              <h4>Front Office Training</h4>
+              <p>Guest service excellence at practice unit</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal-up" style="--d: 0.1s">
+            <img src="assets/eventOrganizer.png" alt="Event Organization" />
+            <div class="gi-overlay">
+              <h4>Event Organization</h4>
+              <p>School events coordination</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Recognition</span>
+          <h2 class="section-title">Certifications & <em>Achievements</em></h2>
+        </div>
+        <div class="achievements-grid">
+          <div class="ach-card reveal-up" style="--d: 0.05s">
+            <div class="ach-image">
+              <img
+                src="assets/sertif1.png"
+                alt="English Conversation Program"
+              />
+            </div>
+            <h4>English Conversation Program</h4>
+            <p>Certificate completion July - November 2024</p>
+            <span class="ach-year">2024</span>
+          </div>
+          <div class="ach-card reveal-up" style="--d: 0.1s">
+            <div class="ach-image">
+              <img
+                src="assets/sertif2.png"
+                alt="Learning Program Certificate"
+              />
+            </div>
+            <h4>Learning Program Certificate</h4>
+            <p>Padjadjaran Suites Resort & Convention Hotel</p>
+            <span class="ach-year">2024</span>
+          </div>
+          <div class="ach-card reveal-up" style="--d: 0.15s">
+            <div class="ach-icon">🎓</div>
+            <h4>SMK Wikrama Bogor Student</h4>
+            <p>Perhotelan Program, 2024-Present</p>
+            <span class="ach-year">2024</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Let's <em>Connect</em></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <p class="contact-intro">
+              Interested in hospitality opportunities? Feel free to reach out!
+            </p>
+            <div class="contact-links">
+              <div class="contact-link">
+                <span class="cl-icon"><i class="fas fa-envelope"></i></span>
+                <div>
+                  <strong>Email</strong>
+                  <span>moudysyahputrie@smkwikrama.sch.id</span>
+                </div>
+              </div>
+              <div class="contact-link">
+                <span class="cl-icon"><i class="fas fa-phone"></i></span>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+62 817-7982-9003</span>
+                </div>
+              </div>
+              <div class="contact-link">
+                <span class="cl-icon"
+                  ><i class="fas fa-map-marker-alt"></i
+                ></span>
+                <div>
+                  <strong>Location</strong>
+                  <span>Sindangsari, Bogor Timur</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section footer-brand">
+            <div class="footer-logo">
+              <span class="logo-initial">M</span>
+            </div>
+            <h3>Moudy Syahputrie</h3>
+            <p>Hospitality Professional</p>
+            <small>Bogor, Indonesia</small>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <nav class="footer-nav">
+              <a href="#about">About</a>
+              <a href="#skills">Skills</a>
+              <a href="#projects">Projects</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#achievements">Achievements</a>
+              <a href="#contact">Contact</a>
+            </nav>
+          </div>
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <div class="footer-contact">
+              <p><strong>Email:</strong> moudysyahputrie@smkwikrama.sch.id</p>
+              <p><strong>Phone:</strong> +62 817-7982-9003</p>
+              <p><strong>Location:</strong> Sindangsari, Bogor Timur</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+          <p>© 2024 Moudy Syahputrie · SMK Wikrama Bogor</p>
+          <p class="footer-quote">"Excellence in every interaction" ✦</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button
+      class="back-top"
+      id="backTop"
+      aria-label="Back to top"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+      // Initialize EmailJS
+      emailjs.init("jK2_Q80q6W1oBFaTz");
+
+      const contactForm = document.getElementById("contactForm");
+      const formSuccess = document.getElementById("formSuccess");
+
+      contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const fname = document.getElementById("fname").value;
+        const femail = document.getElementById("femail").value;
+        const fsubject = document.getElementById("fsubject").value;
+        const fmessage = document.getElementById("fmessage").value;
+
+        // Data yang dikirim sesuai template di EmailJS
+        const templateParams = {
+          from_name: fname,
+          from_email: femail,
+          subject: fsubject,
+          message: fmessage,
+          to_email: "moudysyahputrie@smkwikrama.sch.id",
+        };
+
+        emailjs
+          .send("service_fi78rzq", "template_r6c3whu", templateParams)
+          .then(
+            function (response) {
+              console.log("SUCCESS!", response.status, response.text);
+              formSuccess.style.display = "block";
+              contactForm.style.opacity = "0.5";
+
+              setTimeout(() => {
+                contactForm.reset();
+                formSuccess.style.display = "none";
+                contactForm.style.opacity = "1";
+              }, 3000);
+            },
+            function (error) {
+              console.log("FAILED...", error);
+              alert("Error: " + JSON.stringify(error));
+            },
+          );
+      });
+    </script>
+  </body>
+</html>
