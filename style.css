@@ -769,14 +769,6 @@ textarea {
   animation-delay: var(--d, 0s);
 }
 
-@keyframes fillBar {
-  from {
-    width: 0%;
-  }
-  to {
-    width: attr(data-w %);
-  }
-}
 
 /* ── PROJECTS ────────────────────────────────────────– */
 .projects-timeline {
